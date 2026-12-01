@@ -4,9 +4,6 @@ A multi-user blog built with Flask. Anyone can read posts, registered users can 
 
 > **This is a practice project.** It is my Day 71 project from Dr. Angela Yu's *100 Days of Code: The Complete Python Pro Bootcamp*. The course supplied the project brief, the starter files and the TODO prompts. I worked through them to practise Flask, SQLAlchemy relationships, authentication and deployment. I am keeping it public as an honest record of what I learned and where I still need to improve (see [Known limitations](#known-limitations)).
 >
-> What I changed or added beyond the course: [fill in, e.g. the DiceBear avatars, anything you restructured]
-
-**Live demo:** [add URL] (hosted on [platform])
 
 ## Features
 
