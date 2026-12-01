@@ -53,7 +53,7 @@ class User(db.Model, UserMixin):
     post_comments: Mapped[List["Comment"]] = relationship(back_populates="comment_author")
 
     email: Mapped[str] = mapped_column(String(100), unique=True, nullable=False)
-    password: Mapped[str] = mapped_column(String(40), nullable=False)
+    password: Mapped[str] = mapped_column(String(255), nullable=False)
     name: Mapped[str] = mapped_column(String(100), nullable=False)
 
 
