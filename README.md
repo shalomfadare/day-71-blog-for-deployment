@@ -65,9 +65,6 @@ Deployed on [platform] with `SECRET_KEY` and `DB_URI` set as environment variabl
 
 Things I know are not right yet, and what I would do next:
 
-- **Unprotected "new post" route.** `/new-post` does not use `@admin_only`, so any logged-in user can create posts. It should be admin-only like edit and delete.
-- **Password column is too short.** It is `String(40)`, but a PBKDF2 hash is roughly 100 characters. SQLite does not enforce the limit; stricter databases such as PostgreSQL will reject it. It should be longer (255).
-- **Hard-coded admin check.** The admin is whichever user has `id == 1`, and anonymous visitors reaching an admin route get a server error instead of a 403.
 - **Delete is a plain GET link.** Destructive actions should be POST requests with CSRF protection.
 - **Deleting a post with comments is not handled.** There is no cascade rule on the relationship.
 - **No automated tests.**
